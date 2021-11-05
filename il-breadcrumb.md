@@ -1,6 +1,6 @@
 ## Accessibility Issues
 
-Web Component: [`<il-breadcumb>`](https://github.com/web-illinois/toolkit/wiki/il-breadcrumb)
+Web Component: [`<il-breadcumb>`](https://github.com/web-illinois/toolkit/wiki/il-breadcrumbs)
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/BaRXRNM
 
