@@ -8,4 +8,5 @@
 
 1. Because `il-accordion` is a container for a group of `details` elements, should there at least be an option for the visual styling to more clearly indicate this relationship, by placing a border around the container itself? 
     * Stylistically, this would probably mean "collapsing" some or many of the internal borders.
-    * For an example, see [Accordion Example | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/accordion/accordion.html)
+    * For an example, see [Accordion Example | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/accordion/accordion.html).
+    * Note also the focus styling for what would be, in our case, the `summary` element text.
