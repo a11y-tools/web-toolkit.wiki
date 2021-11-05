@@ -1,12 +1,12 @@
 ## Accessibility Issues
 
-Web Component: [`<il-breadcumb>`](https://github.com/web-illinois/toolkit/wiki/il-breadcrumbs)
+Web Component: [`<il-breadcumbs>`](https://github.com/web-illinois/toolkit/wiki/il-breadcrumbs)
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/BaRXRNM
 
 ### Source Code
 ```
-<il-breadcrumb title="You are here">
+<il-breadcrumbs title="You are here">
   <il-breadcrumbs-page href="/">Home</il-breadcrumbs-page>
   <il-breadcrumbs-page href="#">Major section</il-breadcrumbs-page>
   <il-breadcrumbs-page href="#">Minor section</il-breadcrumbs-page>
