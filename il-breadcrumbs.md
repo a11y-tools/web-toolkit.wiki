@@ -6,38 +6,12 @@ Dev Codepen: https://codepen.io/il-toolkit/pen/BaRXRNM
 
 ### Source Code
 ```
-<il-section-nav>
-      <h3>
-        <a href="#">Programs of Study</a>
-      </h3>
-      <ul>
-        <li>
-          <a href="#">Undergraduate Degrees</a>
-          <ul>
-            <li>
-              <a href="#">Animal Sciences Major</a>
-              <ul>
-                <li>
-                  <a href="#" id="link">Companion Animal Equine Science Active Page</a>
-                </li>
-                <li>
-                  <a href="#">Food Animal Production and Management</a>
-                </li>
-                <li>
-                  <a href="#">Science, Pre-Veterinary, and Medical</a>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a href="#">Computer Science &amp; Animal Science</a>
-            </li>
-            <li>
-              <a href="#">Some Third Thing</a>
-            </li>
-          </ul>
-        </li>
-      </ul>
-    </il-section-nav>
+<il-breadcrumb title="You are here">
+  <il-breadcrumbs-page href="/">Home</il-breadcrumbs-page>
+  <il-breadcrumbs-page href="#">Major section</il-breadcrumbs-page>
+  <il-breadcrumbs-page href="#">Minor section</il-breadcrumbs-page>
+  <il-breadcrumbs-page current href="#">Current page</il-breadcrumbs-page>
+</il-breadcrumbs>
 ```
 
 ### Rendered Shadow DOM Code
