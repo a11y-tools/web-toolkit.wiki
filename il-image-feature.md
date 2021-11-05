@@ -1,1 +1,1 @@
-# `<il-image-feature>` Accessibility Considerations
+## Accessibility Issues
