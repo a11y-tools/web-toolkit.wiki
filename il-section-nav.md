@@ -5,7 +5,7 @@ Web Component: [`<il-section-nav>`](https://github.com/web-illinois/toolkit/wiki
 
 Dev Codepen: https://codepen.io/il-toolkit/pen/QWveprz
 
-## Shadow DOM
+### Rendered Shadow DOM Code
 
 ```
 ...
