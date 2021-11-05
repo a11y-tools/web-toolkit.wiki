@@ -26,6 +26,6 @@ Dev Codepen: https://codepen.io/il-toolkit/pen/PomJdrE
 ```
 
 ## Accessibility Considerations
-* Background images are not rendered in high contrast modes on windows
+* Background images are not rendered in high contrast modes on Windows 10.
 * The use of `role="presentation"` is not needed on a `div` element if the image is considered *decorative*.
 * If the image is *informative* (e.g. presence of non-empty alt attribute) the role should be [`img`](https://w3c.github.io/aria/#img) and the `alt` attribute should generate an `aria-label`, rather than text content.
