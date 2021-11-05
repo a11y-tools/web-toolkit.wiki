@@ -10,4 +10,4 @@
     * Stylistically, this would probably mean "collapsing" some or many of the internal borders.
     * For an example, see [Accordion Example | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/accordion/accordion.html).
     * Note also the focus styling for what would be, in our case, the `summary` element text.
-    * From my perspective, this seems to be a better practice for indicating focus (i.e., go beyond the hover styling).
+    * From my perspective, this seems to be a better practice for indicating focus (i.e., go beyond the hover styling and put a special border around the item with focus).
