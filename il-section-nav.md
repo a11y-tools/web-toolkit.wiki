@@ -22,3 +22,9 @@ Dev Codepen: https://codepen.io/il-toolkit/pen/QWveprz
 ...
 ```
 
+## Accessibility Considerations
+* Accessible name for `button` comes from the text content, but could use `aria-label` if you don't want to deal with the hiding text content. 
+* `aria-expanded` on button element to indicate if navigation is visible or not.
+* Use `aria-hidden="true"` instead of `role="presentation"` to make sure the entire SVG is ignored by assistive technologies.
+* `aria-label` attribute is not need on `svg` element.
+* Not clear from the code pen how the `nav` element defines the navigation landmark region, may also want to allow it to have an accessible name, with a default value "Page Sections" or something.
