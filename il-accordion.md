@@ -1,6 +1,6 @@
 ## Accessibility Issues
 
-1. When there are two or more `il-accordion` elements on a page, is there a way to indicate an `aria-labelled-by` value pointing to a `heading` element for each of them?
+1. When there are two or more `il-accordion` elements on a page, is there a way to indicate an `aria-labelledby` value pointing to a `heading` element for each of them?
 
 2. When an `il-accordion` element has a significant amount of content and may not be easily findable (e.g. requires a lot of scrolling), should it render as a `section` element with an `accessible name`, which would effectively make it a `region` landmark?
 
