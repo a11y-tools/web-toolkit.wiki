@@ -24,3 +24,8 @@ Dev Codepen: https://codepen.io/il-toolkit/pen/PomJdrE
     text alternative
   </div>
 ```
+
+## Accessibility Considerations
+* Background images are not rendered in high contrast modes on windows
+* The use of `role="presentation" is not needed on a `div` element if the image is considered *decorative*.
+* If the image is informative (e.g. presence of non-empty alt attribute) the role should be `img` and the `alt` attribute should generate an `aria-label`.
