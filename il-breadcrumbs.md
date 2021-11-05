@@ -40,4 +40,3 @@ Dev Codepen: https://codepen.io/il-toolkit/pen/BaRXRNM
 
 ## Accessibility Considerations
 * Is a `nav` landmark region defined?  If so can it have an accessible name, with a default value of "Breadcrumbs".
-* Doesn
