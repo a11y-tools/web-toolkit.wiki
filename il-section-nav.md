@@ -27,4 +27,4 @@ Dev Codepen: https://codepen.io/il-toolkit/pen/QWveprz
 * `aria-expanded` on button element to indicate if navigation is visible or not.
 * Use `aria-hidden="true"` instead of `role="presentation"` to make sure the entire SVG is ignored by assistive technologies.
 * `aria-label` attribute is not need on `svg` element.
-* Not clear from the code pen how the `nav` element defines the navigation landmark region, may also want to allow it to have an accessible name, with a default value "Page Sections" or something.
+* Not clear from the code pen how the `nav` element defines the navigation landmark region, will also want to allow it to have an accessible name, maybe with a default value "Page Sections" or something not sure the exact potential usage of the component.
