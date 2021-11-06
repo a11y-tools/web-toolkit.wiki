@@ -1,6 +1,4 @@
-## il-nav-section
-
-### Accessibility Issues
+## Accessibility Issues
 
 1. If it is going to follow the Disclosure Navigation Menu design pattern, it seems to be missing the following:
     * `button` element or `button` role for the menu buttons
