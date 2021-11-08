@@ -6,4 +6,6 @@
     * `aria-expanded` attribute that indicates expanded state of the associated menu
 1. In the menus and submenus, use of `aria-current` to indicate the current page. (Not sure if this is being used, as I was unable to find an example to inspect.)
 
-Reference: [Example Disclosure Navigation Menu | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html)
+References:
+* [Navigation sections](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/navigation/sections/index.html)
+* [Example Disclosure Navigation Menu | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html)
