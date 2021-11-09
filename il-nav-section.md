@@ -1,10 +1,10 @@
 ## Accessibility Issues
 
-1. If it is going to follow the Disclosure Navigation Menu design pattern, it seems to be missing the following:
+1. In order for the `il-nav-section` component to follow the Disclosure Navigation Menu design pattern, the following ARIA role and attributes need to be added:
     * `button` element or `button` role for the menu buttons
     * `aria-controls` attribute that references the menu container the button is associated with
     * `aria-expanded` attribute that indicates expanded state of the associated menu
-1. In the menus and submenus, use of `aria-current` to indicate the current page. (Not sure if this is being used, as I was unable to find an example to inspect.)
+1. Also, in the menus and submenus, the `aria-current` attribute should be used to indicate the current page. (I believe this is already in place, but was difficult to verify based on the test case examples.)
 
 ### Example: Updated with ARIA role, property and state
 
