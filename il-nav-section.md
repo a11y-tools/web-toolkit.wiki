@@ -6,7 +6,7 @@
     * `aria-expanded` attribute that indicates expanded state of the associated menu
 1. In the menus and submenus, use of `aria-current` to indicate the current page. (Not sure if this is being used, as I was unable to find an example to inspect.)
 
-### Example: Updated with ARIA roles, properties and states
+### Example: Updated with ARIA role, property and state
 
 ```
 <il-nav-section id="section-1">
