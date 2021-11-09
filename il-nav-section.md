@@ -28,4 +28,5 @@
 
 ### References
 * [Navigation sections](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/navigation/sections/index.html)
-* [Example Disclosure Navigation Menu | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html)
+* [Disclosure Pattern | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/#disclosure)
+* [Disclosure Navigation Menu Example | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html)
