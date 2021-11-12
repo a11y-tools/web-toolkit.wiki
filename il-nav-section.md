@@ -34,7 +34,7 @@ The Disclosure Navigation Menu patterns make use of this idiom (using the Tab ke
 
 ## References
 * [Toolkit Navigation Sections](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/navigation/sections/index.html)
-* [ACES/Research/Safety](https://cdn.brand.illinois.edu/toolkit/dev/examples/pages/aces-research-safety/index.html)
+* [ACES / Research / Safety | CDN Branding Example](https://cdn.brand.illinois.edu/toolkit/dev/examples/pages/aces-research-safety/index.html)
 * [Disclosure Pattern | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/#disclosure)
 * [Example Disclosure Navigation Menu | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html)
 * [Example Disclosure Navigation Menu with Top-Level Links | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation-hybrid.html)
