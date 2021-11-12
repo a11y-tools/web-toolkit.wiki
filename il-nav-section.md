@@ -35,6 +35,10 @@ The Disclosure Navigation Menu patterns make use of this idiom (using the Tab ke
 
 1. Also, in the current system, there is no way (other than using the Escape key) to close a menu, once it is open, and using the arrow keys to move from one open menu to the next or previous menu results in the submenu content always being exposed to screen reader users (unless they discover that they can use the Escape key to close the menu to hide that content in each instance of advancing to the next or previous menu).
 
+1. In the current system, the top-level menu buttons do not act as toggles, and therefore should not have the 'button' role. The top-level "buttons" are simply links, with the following behaviors built in to them:
+    * When a top-level button includes a link, hitting return or enter takes you to the target of the link.
+    * When a top-level button does not include a link, it is my understanding (unable to find any example pages for this) that hitting return or enter will take you to the target of the first item in the button's submenu. This violates the WCAG requirement that the link text should describe the target of the link.
+
 ## References
 * [Toolkit Navigation Sections](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/navigation/sections/index.html)
 * [ACES / Research / Safety | CDN Branding Example](https://cdn.brand.illinois.edu/toolkit/dev/examples/pages/aces-research-safety/index.html)
