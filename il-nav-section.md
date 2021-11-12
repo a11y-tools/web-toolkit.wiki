@@ -38,6 +38,7 @@ The Disclosure Navigation Menu patterns make use of this idiom (using the Tab ke
 1. In the current system, the top-level menu buttons do not act as toggles, and therefore should not have the 'button' role. The top-level "buttons" are simply links, with the following behaviors built in to them:
     * When a top-level button includes a link, hitting return or enter takes you to the target of the link.
     * When a top-level button does not include a link, it is my understanding (unable to find any example pages for this) that hitting return or enter will take you to the target of the first item in the button's submenu. This violates the WCAG requirement that the link text should describe the target of the link.
+    * When a top-level button (with or without link) receives focus or hover events, the button's submenu is exposed. It can be closed only by using the Escape key, or navigating through the submenu until reaching the end, which takes you to the next top-level menu button (if one exists) or the next focusable element on the page. This means that all users, including screen reader users, who are attempting to navigate (tab through) the top-level menu buttons will also be presented, upon reaching each new button, with all of the content contained in the button's submenu.
 
 ## References
 * [Toolkit Navigation Sections](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/navigation/sections/index.html)
