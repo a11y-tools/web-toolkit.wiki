@@ -1,5 +1,11 @@
 ## Overview
 
+### Key Assertions
+
+1. The Tab key (plus Shift+Tab) should be the primary keyboard affordance for moving through website navigation menus.
+1. You should not have to tab through every link in every submenu to move from one menu to the next.
+1. Use of the arrow keys for navigating through menus may be an enhancement, but should not be required.
+
 The [WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/) recommended design pattern for website navigation menus utilizes the [Disclosure](https://w3c.github.io/aria-practices/#disclosure) widget.
 
 From ARIA Authoring Practices 1.2: Disclosure (Show/Hide)
@@ -24,7 +30,7 @@ This leads to the following conclusion: If users expect that navigation menus co
 The Disclosure Navigation Menu patterns make use of this idiom (using the Tab key to move through lists of links) by creating a "Tab hierarchy" in the following way:
 
 * When you tab to the first top-level menu button, you are given a choice: (1) tab to the next top-level menu button, or (2) hit enter, return, or spacebar to interact with the button, which exposes the button's submenu and allows for tabbing through its list of links. Note: This choice is communicated to screen reader users by informing them that they are on a button that toggles additional content. [Verify and explain how this works]
-* Thus the choice allows the user to either tab through all of the top-level buttons in series, only stopping to interact with a submenu when the top-level button's label indicates that the category is the one they are seeking.
+* Thus the choice allows you to either tab through all of the top-level buttons in series, or to interact with a particular submenu when the label of the top-level button indicates that its submenu is the one you are seeking.
 
 ## Accessibility Issues
 
