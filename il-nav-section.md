@@ -1,12 +1,12 @@
 ## Overview
 
-The recommended design pattern for website navigation menus utilizes the [Disclosure](https://w3c.github.io/aria-practices/#disclosure) widget.
+The [WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/) recommended design pattern for website navigation menus utilizes the [Disclosure](https://w3c.github.io/aria-practices/#disclosure) widget.
 
 From ARIA 1.2: Disclosure (Show/Hide)
 
 > A disclosure is a widget that enables content to be either collapsed (hidden) or expanded (visible). It has two elements: a disclosure button and a section of content whose visibility is controlled by the button.
 
-The two ARIA 1.2 examples that illustrate use of disclosure widgets in a website menu system are:
+The two ARIA 1.2 examples that illustrate the use of disclosure widgets in a website menu system are:
 
 * [Example Disclosure Navigation Menu](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html)
 * [Example Disclosure Navigation Menu with Top-Level Links](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation-hybrid.html)
