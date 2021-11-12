@@ -9,7 +9,7 @@ This summary describes recommended keyboard interaction updates for the `il-nav-
 1. You should not have to tab through every submenu link to move from one menu to the next. This can be accomplished by making each top-level menu button a toggle.
 1. Use of the arrow keys for navigating through menus may be added as an enhancement, but should not be required.
 
-The [WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/) recommended design pattern for website navigation menus utilizes the [Disclosure](https://w3c.github.io/aria-practices/#disclosure) widget.
+The design pattern recommended by the [WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/) for website navigation menus utilizes the [Disclosure](https://w3c.github.io/aria-practices/#disclosure) widget.
 
 From ARIA Authoring Practices 1.2: Disclosure (Show/Hide)
 
@@ -28,11 +28,11 @@ From ARIA Authoring Practices 1.2:
 
 Additionally, the Disclosure Navigation Menu patterns are thought to more closely match website users' expectations regarding keyboard navigation: users expect that in website menu systems, they will be navigating lists of links (as opposed to lists of actions to be performed in the context of an application).
 
-This leads to the following conclusion: If users expect that navigation menus contain lists of links, since these are interactive elements that are, by default, keyboard accessible by using the Tab key, this inherently implies that they would primarily use the Tab key to move through those lists of links.
+This leads to the following conclusion: Because website navigation menus contain lists of links, and because links are interactive elements that are, by default, keyboard accessible and traversed by using the Tab key, it follows that users would expect that using the Tab key would be the primary means of moving through those lists of links.
 
 The Disclosure Navigation Menu patterns make use of this idiom (using the Tab key to move through lists of links) by creating a "Tab hierarchy" in the following way:
 
-* When you tab to the first top-level menu button, you are given a choice: (1) tab to the next top-level menu button, or (2) hit enter, return, or spacebar to interact with the button, which exposes the button's submenu, places focus on the first menu item in the submenu, and allows for tabbing through the remainder of its links.
+* When you tab to the first top-level menu button, you are given a choice: (1) tab to the next top-level menu button, or (2) hit enter, return, or spacebar to interact with the button, which expands the button's submenu, places focus on the first menu item in the submenu, and allows for tabbing through the remainder of its links.
 * Note: This choice is communicated to screen reader users by informing them that they are on a button that toggles additional content. [Verify and explain how this works] When the button is selected, screen reader software will inform the user of how many items are in the submenu.
 * Thus the choice allows you to either tab through all of the top-level buttons in series, or to interact with a particular submenu when the label of the top-level button indicates that its submenu is the one you are seeking.
 
