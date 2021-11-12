@@ -30,7 +30,8 @@ This leads to the following conclusion: If users expect that navigation menus co
 
 The Disclosure Navigation Menu patterns make use of this idiom (using the Tab key to move through lists of links) by creating a "Tab hierarchy" in the following way:
 
-* When you tab to the first top-level menu button, you are given a choice: (1) tab to the next top-level menu button, or (2) hit enter, return, or spacebar to interact with the button, which exposes the button's submenu and allows for tabbing through its list of links. Note: This choice is communicated to screen reader users by informing them that they are on a button that toggles additional content. [Verify and explain how this works]
+* When you tab to the first top-level menu button, you are given a choice: (1) tab to the next top-level menu button, or (2) hit enter, return, or spacebar to interact with the button, which exposes the button's submenu, places focus on the first menu item in the submenu, and allows for tabbing through the remainder of its links.
+* Note: This choice is communicated to screen reader users by informing them that they are on a button that toggles additional content. [Verify and explain how this works] When the button is selected, screen reader software will inform the user of how many items are in the submenu.
 * Thus the choice allows you to either tab through all of the top-level buttons in series, or to interact with a particular submenu when the label of the top-level button indicates that its submenu is the one you are seeking.
 
 ## Accessibility Issues
