@@ -1,5 +1,7 @@
 ## Overview
 
+This summary describes recommended keyboard interaction updates for the `il-nav-section` component.
+
 ### Key Assertions
 
 1. The Tab key (plus Shift+Tab) should be the primary keyboard affordance for moving through website navigation menus.
