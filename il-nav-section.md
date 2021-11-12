@@ -32,7 +32,9 @@ The Disclosure Navigation Menu patterns make use of this idiom (using the Tab ke
 
 1. Also, in the current system, there is no way (other than using the Escape key) to close a menu, once it is open, and using the arrow keys to move from one open menu to the next or previous menu results in the submenu content always being exposed to screen reader users (unless they discover that they can use the Escape key to close the menu to hide that content in each instance of advancing to the next or previous menu).
 
-### References
-* [Navigation sections](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/navigation/sections/index.html)
+## References
+* [Toolkit Navigation Sections](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/navigation/sections/index.html)
+* [ACES/Research/Safety](https://cdn.brand.illinois.edu/toolkit/dev/examples/pages/aces-research-safety/index.html)
 * [Disclosure Pattern | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/#disclosure)
-* [Disclosure Navigation Menu Example | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html)
+* [Example Disclosure Navigation Menu | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html)
+* [Example Disclosure Navigation Menu with Top-Level Links | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation-hybrid.html)
