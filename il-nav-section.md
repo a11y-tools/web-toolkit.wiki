@@ -2,9 +2,9 @@
 
 ### Key Assertions
 
-1. The Tab key (plus Shift+Tab) should be the primary keyboard affordance for moving through website navigation menus.
+1. The Tab key (plus Shift+Tab) should be the primary keyboard affordance for moving through website navigation menus, and the Enter or Return key should be the choice for selecting either a menu (to expand its submenu) or menu item (to follow its link).
 1. You should not have to tab through every link in every submenu to move from one menu to the next.
-1. Use of the arrow keys for navigating through menus may be an enhancement, but should not be required.
+1. Use of the arrow keys for navigating through menus may be added as an enhancement, but should not be required.
 
 The [WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/) recommended design pattern for website navigation menus utilizes the [Disclosure](https://w3c.github.io/aria-practices/#disclosure) widget.
 
