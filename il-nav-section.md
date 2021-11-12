@@ -39,13 +39,14 @@ The Disclosure Navigation Menu patterns make use of this idiom (using the Tab ke
 ## Accessibility Issues
 
 1. Assuming the above-referenced expectation for navigating through links via the Tab key, the current keyboard navigation scheme forces users to tab through each top-level menu button's submenu items in order to reach the next top-level menu. While there is a keyboard shortcut to get to the next or previous menu using the left and right arrow keys:
-    * This is not a behavior that is easily discoverable.
+    * This is not a behavior that is easily discoverable or obvious.
     * The arrow key behaviors are considered optional behaviors in the ARIA Disclosure Navigation Menu design patterns.
-    * The right and left arrow key behaviors in the current system are different from those described in the ARIA Disclosure Navigation Menu design patterns (see the ARIA 1.2 examples listed below).
+    * The right and left arrow key behaviors in the current system are different from those described in the ARIA Disclosure Navigation Menu design patterns (see the ARIA Authoring Practices 1.2 examples listed below).
 
-1. Also, in the current system, there is no way (other than using the Escape key) to close a menu, once it is open, and using the right or left arrow keys to move from one open menu to the next or previous menu results in the submenu content always being exposed to screen reader users (unless they discover that they can use the Escape key to close the menu to hide that content in each instance of advancing to the next or previous menu).
+1. Also, in the current system, the only way to close a submenu once it is open, other than having it close automatically by tabbing through all of the submenu items until reaching the next menu or the end of the last menu, is by using the Escape key.
+    * Using the right or left arrow keys to move from one open menu to the next or previous menu results in the submenu content always being exposed to screen reader users, unless they use the Escape key to close the menu to hide the expanded content that appears in each instance of advancing to the next or previous menu.
 
-1. In the current system, the top-level menu buttons do not act as toggles, and therefore should not have the 'button' role. The top-level "buttons" are simply links, with the following behaviors built in to them:
+1. In the current system, the top-level menu buttons do not act as toggles, and therefore should not have the ARIA 'button' role. The top-level "buttons" are simply links, with the following behaviors built in to them:
     * When a top-level button includes a link, hitting return or enter takes you to the target of the link.
     * When a top-level button does not include a link, it is my understanding (unable to find any example pages for this) that hitting return or enter will take you to the target of the first item in the button's submenu. This violates the WCAG requirement that the link text should describe the target of the link.
     * When a top-level button (with or without link) receives focus or hover events, the button's submenu is exposed. It can be closed only by using the Escape key, or navigating through the submenu until reaching the end, which takes you to the next top-level menu button (if one exists) or the next focusable element on the page. This means that all users, including screen reader users, who are attempting to navigate (tab through) the top-level menu buttons will also be presented, upon reaching each new button, with all of the content contained in the button's submenu.
