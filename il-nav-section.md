@@ -31,9 +31,9 @@ The Disclosure Navigation Menu patterns make use of this idiom (using the Tab ke
 1. Assuming the above-referenced expectation for navigating through links via the Tab key, the current keyboard navigation scheme forces users to tab through each top-level menu button's submenu items in order to reach the next top-level menu. While there is a keyboard shortcut to get to the next or previous menu using the left and right arrow keys:
     * This is not a behavior that is easily discoverable.
     * The arrow key behaviors are considered optional behaviors in the ARIA Disclosure Navigation Menu design patterns.
-    * The arrow key behaviors in the current system are different from those described in the ARIA Disclosure Navigation Menu design patterns (see the ARIA 1.2 examples listed below).
+    * The right and left arrow key behaviors in the current system are different from those described in the ARIA Disclosure Navigation Menu design patterns (see the ARIA 1.2 examples listed below).
 
-1. Also, in the current system, there is no way (other than using the Escape key) to close a menu, once it is open, and using the arrow keys to move from one open menu to the next or previous menu results in the submenu content always being exposed to screen reader users (unless they discover that they can use the Escape key to close the menu to hide that content in each instance of advancing to the next or previous menu).
+1. Also, in the current system, there is no way (other than using the Escape key) to close a menu, once it is open, and using the right or left arrow keys to move from one open menu to the next or previous menu results in the submenu content always being exposed to screen reader users (unless they discover that they can use the Escape key to close the menu to hide that content in each instance of advancing to the next or previous menu).
 
 1. In the current system, the top-level menu buttons do not act as toggles, and therefore should not have the 'button' role. The top-level "buttons" are simply links, with the following behaviors built in to them:
     * When a top-level button includes a link, hitting return or enter takes you to the target of the link.
