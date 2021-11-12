@@ -1,30 +1,36 @@
+## Overview
+
+The recommended design pattern for website navigation menus utilizes the [Disclosure](https://w3c.github.io/aria-practices/#disclosure) widget.
+
+From ARIA 1.2: Disclosure (Show/Hide)
+
+> A disclosure is a widget that enables content to be either collapsed (hidden) or expanded (visible). It has two elements: a disclosure button and a section of content whose visibility is controlled by the button.
+
+The two ARIA 1.2 examples that illustrate use of disclosure widgets in a website menu system are:
+
+* [Example Disclosure Navigation Menu](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html)
+* [Example Disclosure Navigation Menu with Top-Level Links](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation-hybrid.html)
+
+Regarding the examples, and the explanation for why the Disclosure Navigation Menu patterns are recommended instead of using the menu and menubar roles:
+
+From ARIA 1.2:
+
+> Although this example uses the word "menu" in the colloquial sense to refer to a set of navigation links, it does not use the WAI-ARIA menu role. That is because the menu and menubar roles require complex functionality, such as composite widget focus management and first-character navigation, that is unnecessary for typical site navigation.
+
+Additionally, the Disclosure Navigation Menu patterns are thought to more closely match website users' expectations regarding keyboard navigation: users expect that in website menu systems, they will be navigating lists of links (as opposed to lists of actions to be performed in the context of an application).
+
+This leads to the following conclusion: If users expect that navigation menus contain lists of links, since these are interactive elements that are, by default, keyboard accessible by using the Tab key, this inherently implies that they would primarily use the Tab key to move through those lists of links.
+
+The Disclosure Navigation Menu patterns make use of this idiom (using the Tab key to move through lists of links) by creating a "Tab hierarchy" in the following way:
+
+* When you tab to the first top-level menu button, you are given a choice: (1) tab to the next top-level menu button, or (2) hit enter, return, or spacebar to interact with the button, which exposes the button's submenu and allows for tabbing through its list of links. Note: This choice is communicated to screen reader users by informing them that they are on a button that toggles additional content. [Verify and explain how this works]
+* Thus the choice allows the user to either tab through all of the top-level buttons in series, only stopping to interact with a submenu when the top-level button's label indicates that the category is the one they are seeking.
+
 ## Accessibility Issues
 
-1. In order for the `il-nav-section` component to follow the Disclosure Navigation Menu design pattern, the following ARIA role and attributes need to be added:
-    * `button` element or `button` role for the menu buttons
-    * `aria-controls` attribute that references the menu container the button is associated with
-    * `aria-expanded` attribute that indicates expanded state of the associated menu
-1. Also, in the menus and submenus, the `aria-current` attribute should be used to indicate the current page. (I believe this is already in place, but was difficult to verify based on the test case examples.)
+1. Assuming the above-referenced expectation for navigating through links via the Tab key, the current keyboard navigation scheme forces users to tab through each top-level menu button's submenu items in order to reach the next top-level menu. While there is a keyboard shortcut to get to the next menu, namely by using the left and right arrow keys, this is not a pattern that is easily discoverable, and is considered an optional behavior in the ARIA Disclosure Navigation Menu design patterns.
 
-### Example: Updated with ARIA role, property and state
-
-```
-<il-nav-section id="section-1">
-  <a id="link-1" href="#" slot="label" role="button"
-     aria-controls="list-1" aria-expanded="true">Link 1</a>
-  <ul id="list-1" class="il-subnav">
-    <li>
-      <a id="link-1A" href="/tests/success.html">Link 1A</a>
-    </li>
-    <li>
-      <a id="link-1B" href="/tests/success.html">Link 1B</a>
-    </li>
-    <li>
-       <a id="link-1C" href="/tests/success.html">Link 1C</a>
-    </li>
-  </ul>
-</il-nav-section>
-```
+1. Also, in the current system, there is no way (other than using the Escape key) to close a menu, once it is open, and using the arrow keys to move from one open menu to the next or previous menu results in the submenu content always being exposed to screen reader users (unless they discover that they can use the Escape key to close the menu to hide that content in each instance of advancing to the next or previous menu).
 
 ### References
 * [Navigation sections](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/navigation/sections/index.html)
