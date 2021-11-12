@@ -5,7 +5,7 @@ This summary describes recommended keyboard interaction updates for the `il-nav-
 ### Key Assertions
 
 1. The Tab key (plus Shift+Tab) should be the primary keyboard affordance for moving through website navigation menus.
-1. The Enter or Return key should be used for selecting either a menu (to expand its submenu) or a menu item (to follow its link).
+1. The Enter or Return key should be used for selecting either a menu (to expand and enter its submenu) or a menu item (to follow its link).
 1. You should not have to tab through every submenu link to move from one menu to the next. This can be accomplished by making each top-level menu button a toggle.
 1. Use of the arrow keys for navigating through menus may be added as an enhancement, but should not be required.
 
