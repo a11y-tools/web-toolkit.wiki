@@ -36,7 +36,7 @@ The Disclosure Navigation Menu patterns make use of this idiom (using the Tab ke
 * Note: This choice is communicated to screen reader users by informing them that they are on a button that toggles additional content. [Verify and explain how this works] When the button is selected, screen reader software will inform the user of how many items are in the submenu.
 * Thus the choice allows you to either tab through all of the top-level buttons in series, or to interact with a particular submenu when the label of the top-level button indicates that its submenu is the one you are seeking.
 
-## Usability Issues re. Dual-Purpose Buttons
+## Usability Issues with Split Buttons
 
 When a top-level menu button contains link that will take you to another page, as opposed to opening the menu button's submenu, and also encompasses behavior that will open (or toggle) the buttons submenu, the button is known as a split button. The label part of the button, i.e., the link part performs one function, while the chevron icon part of the button (the actual menu button part) toggles the open or closed state of the submenu.
 
