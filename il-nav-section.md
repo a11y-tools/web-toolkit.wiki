@@ -36,6 +36,12 @@ The Disclosure Navigation Menu patterns make use of this idiom (using the Tab ke
 * Note: This choice is communicated to screen reader users by informing them that they are on a button that toggles additional content. [Verify and explain how this works] When the button is selected, screen reader software will inform the user of how many items are in the submenu.
 * Thus the choice allows you to either tab through all of the top-level buttons in series, or to interact with a particular submenu when the label of the top-level button indicates that its submenu is the one you are seeking.
 
+## Usability Issues re. Dual-Purpose Buttons
+
+When a top-level menu button contains link that will take you to another page, as opposed to opening the menu button's submenu, and also encompasses behavior that will open (or toggle) the buttons submenu, the button is known as a split button. The label part of the button, i.e., the link part performs one function, while the chevron icon part of the button (the actual menu button part) toggles the open or closed state of the submenu.
+
+ARIA Authoring Practices
+
 ## Accessibility Issues
 
 1. Assuming the above-referenced expectation for navigating through links via the Tab key, the current keyboard navigation scheme forces users to tab through each top-level menu button's submenu items in order to reach the next top-level menu. While there is a keyboard shortcut to get to the next or previous menu using the left and right arrow keys:
@@ -54,6 +60,7 @@ The Disclosure Navigation Menu patterns make use of this idiom (using the Tab ke
 ## References
 * [Toolkit Navigation Sections](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/navigation/sections/index.html)
 * [ACES / Research / Safety | CDN Branding Example](https://cdn.brand.illinois.edu/toolkit/dev/examples/pages/aces-research-safety/index.html)
+* [Don’t Use Split Buttons for Navigation Menus | Nielsen Norman Group](https://www.nngroup.com/articles/split-buttons-navigation/)
 * [Disclosure Pattern | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/#disclosure)
 * [Example Disclosure Navigation Menu | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html)
 * [Example Disclosure Navigation Menu with Top-Level Links | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation-hybrid.html)
