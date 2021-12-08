@@ -38,7 +38,7 @@ The Disclosure Navigation Menu patterns make use of this idiom (using the Tab ke
 
 ## Usability Issues with Split Buttons
 
-When a top-level menu button contains link that will take you to another page, as opposed to opening the menu button's submenu, and also encompasses behavior that will open (or toggle) the buttons submenu, the button is known as a split button. The label part of the button, i.e., the link part performs one function, while the chevron icon part of the button (the actual menu button part) toggles the open or closed state of the submenu.
+When a top-level menu button contains link that will take you to another page, as opposed to opening the menu button's submenu, and also encompasses behavior that will open (or toggle) the button's submenu, the button is known as a split button. The label part of the button, i.e., the link part performs one function, while the chevron icon part of the button (the actual menu button part) toggles the open or closed state of the submenu.
 
 ARIA Authoring Practices
 
